@@ -1,0 +1,6 @@
+{
+  "name": "Creatory Roles & Duties Search",
+  "description": "Creatory marketing agency accountability structure search engine, duty router, RACI matrix, role guide, and AI query assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
